@@ -1,0 +1,22 @@
+# Reference clone of the original site (not part of the WP theme)
+_reference-source/
+
+# WordPress / PHP
+wp-content/uploads/
+*.log
+
+# Node (build tooling for theme assets)
+node_modules/
+dist/
+build/
+.cache/
+
+# Env / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
