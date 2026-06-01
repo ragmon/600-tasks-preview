@@ -11,6 +11,17 @@ Planning / analysis phase. See [`docs/`](./docs/).
 - [`docs/01-analysis.md`](./docs/01-analysis.md) — analysis of the existing site, content inventory, and proposed plan.
 - [`docs/reference/`](./docs/reference/) — screenshots of the live site.
 
+## HTML preview (static prototype)
+
+The redesigned static site lives in [`html/`](./html/). After push to GitHub, it is published automatically via GitHub Actions to **GitHub Pages**.
+
+Local preview:
+
+```bash
+cd html && python3 -m http.server 8080
+# open http://localhost:8080
+```
+
 ## Original site
 
 - Live: https://yurkokuksa.github.io/600-t
