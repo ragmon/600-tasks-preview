@@ -13,7 +13,11 @@ Planning / analysis phase. See [`docs/`](./docs/).
 
 ## HTML preview (static prototype)
 
-The redesigned static site lives in [`html/`](./html/). After push to GitHub, it is published automatically via GitHub Actions to **GitHub Pages**.
+The redesigned static site lives in [`html/`](./html/). It is published automatically on every push to `main` via GitHub Actions.
+
+**Live preview:** https://ragmon.github.io/600-tasks-preview/
+
+Repository: https://github.com/ragmon/600-tasks-preview
 
 Local preview:
 
